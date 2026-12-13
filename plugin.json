@@ -1,0 +1,11 @@
+{
+  "name": "azure-nvidia-ai-skills",
+  "version": "0.1.0",
+  "description": "Production Agent Skills for Microsoft Azure AI + NVIDIA stacks: AKS GPU FinOps (KAITO, GPU Operator, MIG, DCGM/vLLM), Microsoft Foundry + NVIDIA NIM/Nemotron, and Zero-Trust Agent Security (OpenShell & Kata Sandbox).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Help me decide between AKS Managed GPU pools, KAITO, and NVIDIA GPU Operator for my workloads",
+    "Generate ama-metrics DCGM scrape config and vLLM KV-Cache Prometheus alert rules for AKS",
+    "Design a Zero-Trust AKS architecture using NVIDIA OpenShell and Nemotron on Microsoft Foundry"
+  ]
+}

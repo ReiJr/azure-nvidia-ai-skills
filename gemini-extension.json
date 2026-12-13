@@ -1,0 +1,6 @@
+{
+  "name": "azure-nvidia-ai-skills",
+  "version": "0.1.0",
+  "description": "Agent Skills for Microsoft Azure AI + NVIDIA GPU Engineering (AKS KAITO, GPU Operator, DCGM FinOps, Foundry NIM/Nemotron, and OpenShell Zero-Trust).",
+  "contextFileName": "README.md"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "azure-nvidia-ai-skills",
+  "version": "0.1.0",
+  "description": "Production Agent Skills for Microsoft Azure AI + NVIDIA stacks (AKS GPU FinOps, KAITO, Foundry NIM/Nemotron, and Zero-Trust Agent Security).",
+  "author": {
+    "name": "Reinaldo Inacio",
+    "url": "https://github.com/ReiJr"
+  },
+  "homepage": "https://github.com/ReiJr/azure-nvidia-ai-skills",
+  "repository": "https://github.com/ReiJr/azure-nvidia-ai-skills",
+  "license": "Apache-2.0",
+  "skills": "./skills/"
+}
