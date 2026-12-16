@@ -51,6 +51,14 @@ gemini extensions install https://github.com/ReiJr/azure-nvidia-ai-skills
 
 ---
 
+## Companion MCP Server (`azure-gpu-finops-mcp`)
+
+This plugin includes [`mcp_config.json`](./mcp_config.json) pre-wired for **[ReiJr/azure-gpu-finops-mcp](https://github.com/ReiJr/azure-gpu-finops-mcp)** (live Microsoft Azure Retail Prices API lookup, DCGM + vLLM KV-Cache audits, and AKS/KAITO/MIG manifest generation):
+
+```bash
+pip install git+https://github.com/ReiJr/azure-gpu-finops-mcp.git
+```
+
 ## Bundled FinOps Audit Script
 
 The `aks-nvidia-gpu-finops` skill bundles a zero-dependency Python CLI you (or your agent) can run immediately:

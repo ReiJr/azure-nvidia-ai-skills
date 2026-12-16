@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "azure-gpu-finops": {
+      "command": "python3",
+      "args": ["-m", "azure_gpu_finops_mcp.server"]
+    }
+  }
+}
